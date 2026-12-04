@@ -1,5 +1,93 @@
 const PRODUCTS = [
   {
+    "id": "4632343870",
+    "title": "Medication & Supplement Tracker Web App, Daily Pill Log, Refill & Doctor Checkup, Offline HTML",
+    "price": "9.99",
+    "category": "Web App",
+    "image": "assets/products/4632343870.jpg",
+    "url": "https://www.etsy.com/listing/4632343870"
+  },
+  {
+    "id": "4632343664",
+    "title": "Appointment Booking Tracker Web App, Client Scheduler & Service Calendar, Offline HTML",
+    "price": "12.99",
+    "category": "Web App",
+    "image": "assets/products/4632343664.jpg",
+    "url": "https://www.etsy.com/listing/4632343664"
+  },
+  {
+    "id": "4632271295",
+    "title": "Quran Khatam Tracker Web App, 30 Juz Ramadan Planner, Prayer Times & Imsak, Offline HTML",
+    "price": "14.99",
+    "category": "Web App",
+    "image": "assets/products/4632271295.jpg",
+    "url": "https://www.etsy.com/listing/4632271295"
+  },
+  {
+    "id": "4629716144",
+    "title": "Mini POS Cashier Web App, Offline Inventory & Receipt Tracker, Small Shop Point of Sale",
+    "price": "14.99",
+    "category": "Web App",
+    "image": "assets/products/4629716144.jpg",
+    "url": "https://www.etsy.com/listing/4629716144"
+  },
+  {
+    "id": "4629138716",
+    "title": "ADHD Impulse Pause Vault & Dopamine Jar Budget App, 48-Hour Cooling-Off, Offline Web App",
+    "price": "8.99",
+    "category": "Web App",
+    "image": "assets/products/4629138716.jpg",
+    "url": "https://www.etsy.com/listing/4629138716"
+  },
+  {
+    "id": "4628211304",
+    "title": "Job Hunt Tracker Web App + Excel, Interview Schedule & Application Pipeline",
+    "price": "5.99",
+    "category": "Web App",
+    "image": "assets/products/4628211304.jpg",
+    "url": "https://www.etsy.com/listing/4628211304"
+  },
+  {
+    "id": "4628200600",
+    "title": "Car Maintenance Log Web App + Excel, Vehicle Service & Fuel Tracker, Repair Dashboard",
+    "price": "5.99",
+    "category": "Web App",
+    "image": "assets/products/4628200600.jpg",
+    "url": "https://www.etsy.com/listing/4628200600"
+  },
+  {
+    "id": "4628152442",
+    "title": "Airbnb Host Tracker Web App + Excel, Short-Term Rental Booking & Cleaning Dashboard",
+    "price": "5.99",
+    "category": "Web App",
+    "image": "assets/products/4628152442.jpg",
+    "url": "https://www.etsy.com/listing/4628152442"
+  },
+  {
+    "id": "4627826545",
+    "title": "US Schedule C Tax Tracker Web App + Excel Bonus, 1099 Self-Employed Quarterly Tax Estimator",
+    "price": "5.99",
+    "category": "Web App",
+    "image": "assets/products/4627826545.jpg",
+    "url": "https://www.etsy.com/listing/4627826545"
+  },
+  {
+    "id": "4626393404",
+    "title": "UK MTD Tax Tracker Web App + Excel, Making Tax Digital Sole Trader & Landlord Dashboard",
+    "price": "5.99",
+    "category": "Web App",
+    "image": "assets/products/4626393404.jpg",
+    "url": "https://www.etsy.com/listing/4626393404"
+  },
+  {
+    "id": "4625556160",
+    "title": "Pet Health Tracker Spreadsheet, Vaccination & Medication Schedule, Vet Visit Log",
+    "price": "7.99",
+    "category": "Spreadsheet",
+    "image": "assets/products/4625556160.jpg",
+    "url": "https://www.etsy.com/listing/4625556160"
+  },
+  {
     "id": "4624519583",
     "title": "24 Currency VAT Tracker Web App, Invoice & Exchange Rate Manager, 7 Languages, Bonus Excel",
     "price": "9.99",
